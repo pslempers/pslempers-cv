@@ -55,26 +55,33 @@ header {
     display:flex;
     justify-content: space-around;
     padding:1.2em;
+    margin:0;
 }
 
 /* * -- 2c. Bio Section  */
 .bio {
     background-color: #232323;
-    display:flex;
-    justify-content:center;
+    display:grid;
+    grid-template-columns: 1fr 1fr;
+    margin:0 2em;
 }
 
-.bio-content {
-    flex-shrink: 6;
+.column-1,
+.column-2 {
+  padding: 15px;
 }
 
 /* * -- 2d. Main Story Boxes */
 main {
     background-color: #232323;
-
+    margin:2em;
+    padding:2em 0;
 }
 
 /* 3. IMAGES */
-
+img {
+    max-inline-size:100%;
+    position: relative;
+}
 
 /* 4. FOOTER */
