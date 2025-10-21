@@ -1,0 +1,80 @@
+/*****************************
+* Peter Slempers CV Website
+* 
+*
+* TABLE OF CONTENTS
+* 1. GENERAL
+* 
+* 2. LAYOUT
+* -- 2a. Header
+* -- 2b. Nav & Links
+* -- 2c. Main Story Boxes
+*
+* 3. IMAGES
+*
+* 4. FOOTER
+*/
+
+/* 1. GENERAL */
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100..900&display=swap');
+
+
+a:link,
+a:visited{
+    color:#fff;
+    text-decoration: none;
+}
+
+a:link .active {
+    color:#fff;
+}
+
+a:hover {
+    color:#f5df3c;
+}
+
+body {
+    background-color: #000;
+    font-family: "Roboto", sans-serif;
+    color: #fff;
+}
+
+
+
+/* 2. LAYOUT */
+/* * -- 2a. Header */
+header {
+    background-color: #000000;
+    margin:0;
+    padding: 2em;
+}
+
+/* * -- 2b. Nav & Links */
+.main-nav {
+    background-color: #232323;
+    display:flex;
+    justify-content: space-around;
+    padding:1.2em;
+}
+
+/* * -- 2c. Bio Section  */
+.bio {
+    background-color: #232323;
+    display:flex;
+    justify-content:center;
+}
+
+.bio-content {
+    flex-shrink: 6;
+}
+
+/* * -- 2d. Main Story Boxes */
+main {
+    background-color: #232323;
+
+}
+
+/* 3. IMAGES */
+
+
+/* 4. FOOTER */
